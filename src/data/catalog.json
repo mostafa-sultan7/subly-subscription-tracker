@@ -1,0 +1,13 @@
+{
+  "categories": ["Streaming", "Music", "Software", "Cloud storage", "Internet & Phone", "Fitness", "News", "Gaming", "Education", "Utilities", "Other"],
+  "presets": [
+    { "name": "Netflix", "category": "Streaming", "icon": "film", "color": "#E50914", "frequency": "monthly" },
+    { "name": "Spotify", "category": "Music", "icon": "musical-notes", "color": "#1DB954", "frequency": "monthly" },
+    { "name": "YouTube Premium", "category": "Streaming", "icon": "logo-youtube", "color": "#FF0000", "frequency": "monthly" },
+    { "name": "Internet", "category": "Internet & Phone", "icon": "wifi", "color": "#0EA5E9", "frequency": "monthly" },
+    { "name": "Gym", "category": "Fitness", "icon": "barbell", "color": "#F97316", "frequency": "monthly" },
+    { "name": "Cloud storage", "category": "Cloud storage", "icon": "cloud", "color": "#6366F1", "frequency": "monthly" },
+    { "name": "Mobile plan", "category": "Internet & Phone", "icon": "phone-portrait", "color": "#14B8A6", "frequency": "monthly" },
+    { "name": "Newspaper", "category": "News", "icon": "newspaper", "color": "#64748B", "frequency": "annual" }
+  ]
+}
